@@ -134,7 +134,7 @@ const stepMeta = {
   4: { titleKey: "step4Title", chipKey: "step4NavHint", helperKey: "helperStep4" },
 };
 
-const TEST_OPEN_STEPS_123 = true;
+const TEST_OPEN_STEPS_123 = false;
 
 const state = {
   currentStep: 1,
